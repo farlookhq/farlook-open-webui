@@ -5,13 +5,15 @@
 <p align="center">Search from Open WebUI and open the sources behind a chat answer.</p>
 
 <p align="center">
-  <strong>Python toolkit</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
+  <strong>Python toolkit</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="API.md">21 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
 </p>
 
 ## Install
 
-Run `python build.py`. In Workspace → Tools, create **one** toolkit:
-paste `dist/farlook.py` for the standard runtime or `dist/farlook_sandbox.py`
+[Download farlook.py](https://github.com/farlookhq/farlook-open-webui/releases/download/v0.1.0/farlook.py) · [Sandbox version](https://github.com/farlookhq/farlook-open-webui/releases/download/v0.1.0/farlook_sandbox.py)
+
+In Workspace → Tools, create **one** toolkit:
+paste `farlook.py` for the standard runtime or `farlook_sandbox.py`
 when Tool Sandbox is enabled. The latter uses the host's `http_request`.
 Allow the server to reach `https://farlook.dev`. Set `API_KEY` in Valves
 using a [scoped key](https://farlook.dev/dashboard/keys). Restrict access:
@@ -20,8 +22,6 @@ all users of this toolkit share that workspace and its credits.
 Enable the toolkit in chat and ask for `farlook_search` on Python zoneinfo,
 then `farlook_extract` on one public source. Both emit source events for
 citations. Valves control result count and the maximum preview length.
-
-Test locally: `uv run --no-project --with pydantic --with httpx python -m unittest`.
 
 ## Try it
 
@@ -36,6 +36,9 @@ Look for `x-ratelimit-remaining` and a GitHub Docs link. Expand the tool activit
 [Check the source](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api)
 
 ## Web tools
+
+The [21 API tools](API.md) return bounded JSON previews. Workspace reads
+and changes are disabled by default. The shortcuts below also emit citations.
 
 | Tool | Scope | Output |
 | :--- | :--- | :--- |
@@ -57,6 +60,15 @@ in a rolling 24-hour window. No key is required.
 
 From this checkout, run `python3 check.py` with Python 3.10+ to verify the
 guest endpoint. The script lists the tools without calling either one.
+
+<details>
+<summary><strong>Developer setup and tests</strong></summary>
+
+Run `python build.py` to write both versions into `dist/`.
+
+`uv run --no-project --with pydantic --with httpx python -m unittest`
+
+</details>
 
 <details>
 <summary><strong>Troubleshooting and privacy</strong></summary>
