@@ -1,0 +1,1 @@
+Use the Farlook tools to find GitHub’s REST API rate limits. Which response header tells me how many requests remain? Link the exact GitHub documentation page.
