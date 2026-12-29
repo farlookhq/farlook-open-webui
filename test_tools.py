@@ -20,7 +20,8 @@ class ToolTest(unittest.IsolatedAsyncioTestCase):
             for n, _ in inspect.getmembers(self.tools, inspect.ismethod)
             if not n.startswith("_")
         ]
-        self.assertEqual(len(names), 23)
+        self.assertEqual(len(names), 29)
+        self.assertIn("farlook_data_call", names)
         self.assertTrue({"farlook_extract", "farlook_search"}.issubset(names))
 
     async def test_citations(self):

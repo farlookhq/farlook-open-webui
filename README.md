@@ -5,12 +5,12 @@
 <p align="center">Search from Open WebUI and open the sources behind a chat answer.</p>
 
 <p align="center">
-  <strong>Python toolkit</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="API.md">21 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
+  <strong>Python toolkit</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="API.md">27 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
 </p>
 
 ## Install
 
-[Download farlook.py](https://github.com/farlookhq/farlook-open-webui/releases/download/v0.1.0/farlook.py) · [Sandbox version](https://github.com/farlookhq/farlook-open-webui/releases/download/v0.1.0/farlook_sandbox.py)
+[Download farlook.py](https://github.com/farlookhq/farlook-open-webui/releases/download/v0.2.0/farlook.py) · [Sandbox version](https://github.com/farlookhq/farlook-open-webui/releases/download/v0.2.0/farlook_sandbox.py)
 
 In Workspace → Tools, create **one** toolkit:
 paste `farlook.py` for the standard runtime or `farlook_sandbox.py`
@@ -37,7 +37,7 @@ Look for `x-ratelimit-remaining` and a GitHub Docs link. Expand the tool activit
 
 ## Web tools
 
-The [21 API tools](API.md) return bounded JSON previews. Workspace reads
+The [27 API tools](API.md) return bounded JSON previews. Workspace reads
 and changes are disabled by default. The shortcuts below also emit citations.
 
 | Tool | Scope | Output |
